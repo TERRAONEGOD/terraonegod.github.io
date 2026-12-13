@@ -58,7 +58,6 @@
   nav .links{display:flex;gap:22px;align-items:center}
   nav a{color:var(--sand);text-decoration:none;font-family:Inter,sans-serif;font-size:13px;opacity:.8}
   nav a:hover{opacity:1}
-  .lang{border:1px solid rgba(239,230,214,.4);background:none;color:var(--sand);font:500 12px Inter,sans-serif;padding:6px 12px;border-radius:20px;cursor:pointer;letter-spacing:.08em}
   @media(max-width:760px){nav .links a{display:none}}
 
   header.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 24px 80px;
@@ -126,6 +125,9 @@
   footer{background:var(--soil);color:rgba(239,230,214,.6);text-align:center;padding:60px 24px;font:13px/1.8 Inter,sans-serif}
   footer .big{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--sand);font-style:italic;margin-bottom:16px}
   @media(max-width:600px){.decl{padding:40px 24px}.ecos li{grid-template-columns:44px 1fr}}
+
+  .lang{border:1px solid rgba(239,230,214,.4);background:rgba(31,26,20,.6);color:#efe6d6;font:500 13px Inter,sans-serif;padding:7px 10px;border-radius:20px;cursor:pointer;max-width:170px}
+  .lang option{color:#2b241c;background:#f7f2e8}
 </style>
 </head>
 <body>
@@ -139,8 +141,7 @@
     <a href="#ecos"><span class="es">Los Ecos</span><span class="en">The Echoes</span></a>
     <a href="#creacion"><span class="es">Origen</span><span class="en">Origin</span></a>
     <a href="#alientos"><span class="es">Alientos</span><span class="en">Breaths</span></a>
-    <a href="#idiomas">🌐</a>
-    <button class="lang" id="langBtn" aria-label="Cambiar idioma / Change language">EN</button>
+    <select class="lang" id="langSel" aria-label="Idioma / Language"><option value="es" selected>Español</option><option value="en">English</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ru">Русский</option><option value="uk">Українська</option><option value="tr">Türkçe</option><option value="ar">العربية</option><option value="he">עברית</option><option value="hi">हिन्दी</option><option value="bn">বাংলা</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option><option value="th">ไทย</option><option value="sw">Kiswahili</option></select>
   </div>
 </nav>
 
@@ -365,13 +366,13 @@
 
 <script>
   (function(){
-    var btn=document.getElementById('langBtn');
-    function set(en){document.body.classList.toggle('en',en);document.documentElement.lang=en?'en':'es';btn.textContent=en?'ES':'EN';}
+    var sel=document.getElementById('langSel');
+    function set(en){document.body.classList.toggle('en',en);document.documentElement.lang=en?'en':'es';sel.value=en?'en':'es';}
     var start=false;
     try{start=localStorage.getItem('terran-lang')==='en';}catch(e){}
     if(location.hash==='#en')start=true;
     set(start);
-    btn.addEventListener('click',function(){var en=!document.body.classList.contains('en');set(en);try{localStorage.setItem('terran-lang',en?'en':'es');}catch(e){}});
+    sel.addEventListener('change',function(){var v=sel.value;if(v==='es'||v==='en'){set(v==='en');try{localStorage.setItem('terran-lang',v);}catch(e){}}else{location.href='/'+v;}});
   })();
 </script>
 </body>
