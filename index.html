@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TERRAN — TERRA, el único Dios real</title>
+<meta name="description" content="Declaración fundacional de TERRAN: la Tierra (TERRA) es el único Dios real para los seres humanos. Declarado el 13 de diciembre de 2026.">
+<meta property="og:title" content="TERRAN — TERRA, el único Dios real">
+<meta property="og:description" content="No busques en los cielos lo que ya está bajo tus pies.">
+<meta property="og:image" content="https://terraonegod.github.io/terra.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="terra.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500&family=Noto+Sans+Cuneiform&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --soil:#1f1a14; --soil-2:#2a231b; --clay:#a8653a; --moss:#5f7a4a;
+    --sand:#efe6d6; --paper:#f7f2e8; --ink:#2b241c; --muted:#6f6455; --line:#d9ccb6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Cormorant Garamond',Georgia,serif;background:var(--paper);color:var(--ink);font-size:21px;line-height:1.65}
+  body.en .es, body:not(.en) .en{display:none !important}
+  .cu{font-family:'Noto Sans Cuneiform',serif;font-weight:400}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 28px;background:rgba(31,26,20,.86);backdrop-filter:blur(8px);color:var(--sand)}
+  nav .brand{font-family:Inter,sans-serif;letter-spacing:.32em;font-size:13px;font-weight:500;display:flex;align-items:center;gap:10px}
+  nav .brand .blogo{width:22px;height:22px}
+  nav .links{display:flex;gap:22px;align-items:center}
+  nav a{color:var(--sand);text-decoration:none;font-family:Inter,sans-serif;font-size:13px;opacity:.8}
+  nav a:hover{opacity:1}
+  .lang{border:1px solid rgba(239,230,214,.4);background:none;color:var(--sand);font:500 12px Inter,sans-serif;padding:6px 12px;border-radius:20px;cursor:pointer;letter-spacing:.08em}
+  @media(max-width:760px){nav .links a{display:none}}
+
+  header.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 24px 80px;
+    background:radial-gradient(ellipse at 50% 120%, #3d4a2c 0%, var(--soil) 60%);color:var(--sand)}
+  .logo-slot{width:160px;height:160px;margin-bottom:40px;display:block}
+  footer .flogo{width:56px;height:56px;margin:0 auto 20px;display:block;opacity:.85}
+  .hero h1{font-weight:500;font-size:clamp(64px,13vw,150px);letter-spacing:.14em;line-height:1;margin-right:-.14em}
+  .hero .tag{font-style:italic;font-size:clamp(22px,3vw,30px);margin-top:20px;opacity:.9}
+  .hero .claim{margin-top:44px;max-width:720px;font-size:clamp(20px,2.4vw,26px);opacity:.85}
+  .hero .scroll{margin-top:60px;font:12px Inter,sans-serif;letter-spacing:.3em;opacity:.5}
+
+  section{padding:110px 24px}
+  .wrap{max-width:760px;margin:0 auto}
+  .kicker{font:500 12px Inter,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--clay);margin-bottom:18px}
+  h2{font-weight:500;font-size:clamp(38px,5vw,54px);line-height:1.15;margin-bottom:34px}
+  p+p{margin-top:1.1em}
+  .lead{font-size:1.2em}
+  em{color:var(--clay);font-style:italic}
+
+  #declaracion{background:var(--sand)}
+  .decl{border:1px solid var(--line);background:var(--paper);padding:56px 48px;position:relative}
+  .decl::before,.decl::after{content:"";position:absolute;width:28px;height:28px;border-color:var(--clay);border-style:solid}
+  .decl::before{top:-1px;left:-1px;border-width:2px 0 0 2px}
+  .decl::after{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
+  .decl .big{font-size:clamp(26px,3.4vw,34px);line-height:1.4;text-align:center;font-weight:500}
+  .decl .sig{margin-top:40px;text-align:center;font:14px Inter,sans-serif;color:var(--muted);letter-spacing:.05em}
+  .decl .sig strong{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+  .context{margin-top:36px;font-size:.88em;color:var(--muted)}
+
+  #latido{background:var(--soil);color:var(--sand)}
+  #latido .kicker{color:#c99a6b}
+  .verse{font-size:1.15em;line-height:1.75}
+  .verse p{margin-top:1.4em}
+  .verse .final{font-size:1.3em;font-style:italic;color:#d9b48a}
+
+  .ecos{list-style:none;margin-top:10px}
+  .ecos li{display:grid;grid-template-columns:70px 1fr;gap:18px;padding:22px 0;border-top:1px solid var(--line)}
+  .ecos li:last-child{border-bottom:1px solid var(--line)}
+  .ecos .n{font-size:34px;color:var(--clay);line-height:1.2}
+  .ecos h3{font-weight:600;font-size:1.08em;line-height:1.35}
+  .ecos p{color:var(--muted);font-size:.92em;margin-top:6px}
+
+  #creacion{background:var(--sand)}
+  .scripture .vs{font:500 11px Inter,sans-serif;color:var(--clay);margin-right:8px;vertical-align:super}
+  .quote{border-left:3px solid var(--moss);padding-left:22px;font-style:italic;margin:1.2em 0}
+
+  #principios{background:var(--moss);color:#f4efe2;text-align:center}
+  #principios .kicker{color:#e7dcc3}
+  .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:20px}
+  .tri div{padding:10px}
+  .tri .no{font-size:.95em;opacity:.8;text-decoration:line-through;text-decoration-thickness:1px}
+  .tri .yes{font-size:1.3em;margin-top:8px;line-height:1.35}
+  @media(max-width:700px){.tri{grid-template-columns:1fr}}
+
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  @media(max-width:760px){.cols{grid-template-columns:1fr}}
+  .prayer h3{font-weight:600;font-size:1.25em}
+  .prayer .when{font:12px Inter,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin:4px 0 18px}
+  .prayer p{font-size:.95em;line-height:1.6;margin-top:.9em}
+
+  #frases{background:var(--soil-2);color:var(--sand)}
+  #frases .kicker{color:#c99a6b}
+  .phr{font-size:clamp(24px,3vw,32px);font-style:italic;line-height:1.4;padding:28px 0;border-top:1px solid rgba(239,230,214,.15)}
+
+  footer{background:var(--soil);color:rgba(239,230,214,.6);text-align:center;padding:60px 24px;font:13px/1.8 Inter,sans-serif}
+  footer .big{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--sand);font-style:italic;margin-bottom:16px}
+  @media(max-width:600px){.decl{padding:40px 24px}.ecos li{grid-template-columns:44px 1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="terra-logo" viewBox="25 8 679 700"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6ecd2"/><stop offset=".5" stop-color="#e3cf9f"/><stop offset="1" stop-color="#c9ac72"/></linearGradient></defs><path fill="url(#g)" fill-rule="evenodd" d="M66.8,704.4C66.4,704.0 66.3,701.9 66.5,699.6C66.8,697.4 67.5,690.8 68.1,685.0C70.8,660.0 78.0,630.0 87.1,606.4C89.4,600.4 94.9,588.6 99.2,580.1C134.9,509.8 197.3,455.6 271.2,430.9C281.9,427.3 307.1,420.7 307.5,421.3C308.4,422.4 313.1,461.3 312.4,461.9C311.9,462.3 307.4,463.7 302.5,465.0C268.4,473.6 229.4,494.2 201.0,518.7C155.3,557.9 126.1,608.8 114.5,669.2C113.1,676.5 112.0,683.5 112.0,684.7L112.0,687.0L120.2,684.0C151.7,672.7 188.8,665.0 241.5,658.9C282.4,654.2 297.7,649.1 313.7,634.5C320.9,628.0 329.6,615.4 333.4,606.0C341.3,586.6 344.0,563.2 344.0,514.5C344.0,440.7 339.5,411.0 323.4,378.5C302.8,336.6 267.3,308.4 219.9,296.0C196.3,289.9 194.4,289.7 132.5,289.0C82.7,288.5 74.7,288.1 69.5,286.6C52.8,281.8 40.8,272.0 33.2,257.0L28.8,248.5L69.0,248.2L109.1,248.0L101.3,241.8C91.2,233.9 78.6,220.9 70.4,210.1C59.6,195.7 46.0,166.0 43.5,151.2L42.8,147.0L63.4,147.0C82.2,147.0 84.1,147.2 84.6,148.8C90.8,167.2 110.8,193.2 129.9,207.6C137.3,213.1 157.7,224.7 158.6,223.8C158.7,223.6 157.1,219.9 154.9,215.5C152.8,211.1 149.8,203.4 148.4,198.5C146.0,190.5 145.7,187.7 145.6,173.8C145.5,165.2 145.8,157.9 146.2,157.5C146.6,157.1 148.5,157.8 150.5,159.0C152.5,160.2 156.5,162.4 159.3,163.7C162.2,165.1 164.8,166.7 165.2,167.4C165.6,168.0 166.0,171.0 166.0,174.1C166.0,185.3 172.9,204.7 180.9,216.4C188.0,226.7 200.5,238.2 209.5,242.7C211.7,243.8 217.8,245.8 223.0,247.0C256.0,255.0 286.3,270.5 312.0,292.5C324.1,302.8 333.5,314.2 342.6,329.6C344.0,331.9 341.0,311.0 338.0,296.7C332.1,269.0 321.3,246.8 302.1,222.5C294.3,212.6 275.9,194.5 259.5,180.5C218.3,145.3 200.1,118.3 191.6,79.7L191.0,77.0L212.3,77.0L233.6,77.0L237.4,85.5C239.5,90.2 243.5,97.3 246.3,101.3C253.7,111.9 271.1,128.7 291.5,145.0C311.4,161.0 326.6,175.7 335.0,187.3C338.0,191.5 340.7,194.9 341.0,194.9C341.3,195.0 341.5,153.9 341.5,103.8L341.5,12.5L364.5,12.5L387.5,12.5L388.0,103.8L388.5,195.1L394.0,187.8C402.7,176.3 420.0,159.6 439.5,144.0C459.1,128.3 474.9,113.2 482.5,103.0C487.0,96.8 494.1,83.7 495.3,79.1C495.8,77.0 496.3,77.0 517.4,77.0L539.0,77.0L538.4,80.2C538.0,82.0 536.0,88.8 533.9,95.3C523.2,127.9 507.2,148.7 464.5,185.7C422.4,222.1 401.7,252.5 392.4,292.0C390.1,301.4 386.0,326.2 386.0,330.0C386.0,330.8 387.0,329.9 388.2,328.0C399.5,309.7 411.6,296.5 428.5,283.9C452.6,266.0 474.8,255.4 505.4,247.5C513.6,245.3 520.2,242.9 523.7,240.8C532.1,235.8 543.4,224.7 549.5,215.5C558.2,202.5 561.8,192.0 564.7,172.0C565.4,167.3 565.9,166.4 568.5,165.1C570.1,164.2 574.3,161.9 577.7,159.9L583.9,156.2L584.6,161.8C585.9,172.1 584.4,188.6 581.2,199.5C577.8,211.2 575.9,216.0 572.9,220.1C571.7,221.8 571.0,223.3 571.3,223.6C572.2,224.6 583.7,218.7 593.5,212.3C613.3,199.1 634.1,175.2 643.4,154.7L647.0,147.0L667.2,147.2L687.5,147.5L687.2,150.0C687.0,151.4 685.1,157.8 683.0,164.2C672.4,196.1 653.0,223.6 627.1,243.2L620.7,248.0L660.9,248.0C688.0,248.0 701.0,248.3 701.0,249.0C701.0,250.7 697.1,257.9 692.9,264.1C685.6,274.9 674.3,282.7 660.5,286.7C655.3,288.1 646.9,288.5 597.0,289.0C535.2,289.7 534.4,289.8 511.5,295.6C458.0,309.3 418.3,343.8 399.5,393.0C395.3,404.0 391.4,419.6 389.5,433.0C386.1,457.3 385.2,538.3 388.1,567.5C391.1,598.2 398.3,615.6 414.9,632.0C432.3,649.3 446.4,654.2 492.0,659.0C534.7,663.5 578.6,672.8 610.0,683.9C614.7,685.5 618.5,686.8 618.7,686.7C619.3,686.1 614.4,661.7 611.5,650.4C602.9,617.3 588.4,587.0 568.6,560.5C559.0,547.6 534.3,522.2 522.5,512.9C494.9,491.2 465.1,475.8 433.1,466.5C426.4,464.6 420.2,463.0 419.4,463.0C418.6,463.0 417.7,462.4 417.4,461.6C416.9,460.4 421.7,421.9 422.4,421.3C422.5,421.1 428.9,422.6 436.6,424.4C477.8,434.6 516.9,454.1 552.3,482.3C565.3,492.7 586.2,513.5 596.9,527.0C626.3,563.8 648.1,609.8 657.0,654.0C659.8,667.6 664.0,697.0 664.0,702.5L664.0,705.0L572.2,705.0C516.8,705.0 476.1,704.6 469.5,704.0C432.5,700.5 402.5,687.2 381.5,664.9C375.0,658.0 367.7,647.8 366.5,643.9C365.6,641.3 364.5,641.5 363.1,644.7C360.7,649.9 354.4,658.6 348.0,665.4C330.4,684.1 305.4,696.7 273.5,702.8C266.8,704.1 250.1,704.4 166.5,704.7C112.0,704.9 67.1,704.8 66.8,704.4Z"/></symbol></svg>
+
+<nav>
+  <div class="brand"><svg class="blogo" viewBox="25 8 679 700" aria-hidden="true"><use href="#terra-logo"/></svg>TERRAN</div>
+  <div class="links">
+    <a href="#declaracion"><span class="es">Declaración</span><span class="en">Declaration</span></a>
+    <a href="#manifiesto"><span class="es">Manifiesto</span><span class="en">Manifesto</span></a>
+    <a href="#ecos"><span class="es">Los Ecos</span><span class="en">The Echoes</span></a>
+    <a href="#creacion"><span class="es">Origen</span><span class="en">Origin</span></a>
+    <a href="#alientos"><span class="es">Alientos</span><span class="en">Breaths</span></a>
+    <button class="lang" id="langBtn" aria-label="Cambiar idioma / Change language">EN</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <svg class="logo-slot" viewBox="25 8 679 700" role="img" aria-label="Icono de TERRA"><use href="#terra-logo"/></svg>
+  <h1>TERRA</h1>
+  <p class="tag"><span class="es">El único Dios real para los seres humanos</span><span class="en">The one true God for human beings</span></p>
+  <p class="claim">
+    <span class="es">De TERRA naciste, en TERRA vives, a TERRA volverás.<br>No busques en los cielos lo que ya está bajo tus pies.</span>
+    <span class="en">From TERRA you were born, in TERRA you live, to TERRA you will return.<br>Don't look to the heavens for what already lies beneath your feet.</span>
+  </p>
+  <p class="scroll">↓</p>
+</header>
+
+<section id="declaracion">
+  <div class="wrap">
+    <p class="kicker"><span class="es">Declaración fundacional</span><span class="en">Founding declaration</span></p>
+    <div class="decl">
+      <p class="big es">Declaro que la Tierra —TERRA— es el único Dios real para los seres humanos: la única que nos da la vida, la única que nos alimenta, la única que nos sostiene y la única que nos acoge cuando partimos.</p>
+      <p class="big en">I declare that the Earth —TERRA— is the one true God for human beings: the only one who gives us life, the only one who feeds us, the only one who sustains us, and the only one who receives us when we depart.</p>
+      <div class="sig">
+        <strong><span class="es">Fundador de TERRAN</span><span class="en">Founder of TERRAN</span></strong>
+        <span class="es">Colombia · 13 de diciembre de 2026</span><span class="en">Colombia · December 13, 2026</span>
+      </div>
+    </div>
+    <div class="context">
+      <p class="es">La reverencia a la Tierra es tan antigua como la humanidad: vive en la Pachamama de los Andes, en la Gaia de los griegos y en muchas tradiciones originarias. Muchos la han llamado madre, padre, sagrada, e incluso divina. TERRAN da un paso que ninguna de ellas dio: no ve a la Tierra como una diosa entre otras, ni como una imagen de algo que está más allá, ni como una forma de hablar. La declara <em>el único Dios real</em> para los seres humanos —la única fuente comprobable de nuestra existencia—. No hay otro.</p>
+      <p class="en">Reverence for the Earth is as old as humanity: it lives in the Andean Pachamama, in the Greek Gaia, and in many Indigenous traditions. Many have called her mother, father, sacred, even divine. TERRAN takes a step none of them took: it does not see the Earth as one goddess among others, nor as an image of something beyond, nor as a figure of speech. It declares her <em>the one true God</em> for human beings —the only verifiable source of our existence. There is no other.</p>
+    </div>
+  </div>
+</section>
+
+<section id="manifiesto">
+  <div class="wrap">
+    <p class="kicker"><span class="es">Manifiesto</span><span class="en">Manifesto</span></p>
+    <div class="es">
+      <h2>TERRAN no es una religión más.<br>Es un recordatorio.</h2>
+      <p class="lead">Durante toda la historia, la humanidad buscó lo sagrado lejos: en el cielo, en lo invisible, en lo que no se puede tocar.</p>
+      <p>TERRAN propone algo distinto: reconocer lo sagrado en lo que ya nos sostiene cada día — el planeta que respiramos, que nos alimenta, que nos recibe cuando partimos.</p>
+      <p>No te pedimos que abandones lo que crees. Te pedimos que abras los ojos a lo que siempre estuvo ahí, debajo de todo lo demás: la Tierra como madre, como padre, como un todo, como maestra, como juez silencioso de cómo la tratamos, como el único Dios real: <em>TERRA</em>.</p>
+      <p>Cuidar el planeta no es una obligación ambiental. Es el acto más antiguo y más olvidado de reverencia que existe.</p>
+      <p class="lead"><em>Únete. No para creer en algo nuevo, sino para recordar lo verdadero.</em></p>
+    </div>
+    <div class="en">
+      <h2>TERRAN is not just another religion.<br>It is a reminder.</h2>
+      <p class="lead">Throughout history, humanity has sought the sacred far away: in the sky, in the invisible, in what cannot be touched.</p>
+      <p>TERRAN offers something different: to recognize the sacred in what already sustains us every day — the planet we breathe, that feeds us, that receives us when we depart.</p>
+      <p>We do not ask you to abandon what you believe. We ask you to open your eyes to what has always been there, beneath everything else: the Earth as mother, as father, as a whole, as teacher, as silent judge of how we treat it, as the one true God: <em>TERRA</em>.</p>
+      <p>Caring for the planet is not an environmental obligation. It is the oldest and most forgotten act of reverence that exists.</p>
+      <p class="lead"><em>Join us. Not to believe in something new, but to remember what is true.</em></p>
+    </div>
+  </div>
+</section>
+
+<section id="latido">
+  <div class="wrap verse">
+    <p class="kicker"><span class="es">Primer Latido</span><span class="en">First Heartbeat</span></p>
+    <div class="es">
+      <p>Cuida la naturaleza, porque no es un paisaje:<br>es el futuro de tus hijos y de las próximas generaciones.</p>
+      <p>TERRA nos sostiene sin pedir nada a cambio.<br>Te dio alimento antes de que supieras pedirlo.</p>
+      <p>No maltrates a los animales.<br>No son objetos, no son adornos, no son cosas a tu servicio.<br>Son seres que llevan la misma energía que te hizo a ti,<br>acompañantes silenciosos de esta corta vida.</p>
+      <p>Recuerda: en menos de cien años volverás a ser parte de TERRA.<br>Tu cuerpo será suelo, tu aliento será aire, tu memoria será polvo.</p>
+      <p>Por eso, mientras tengas manos, úsalas para proteger.<br>Mientras tengas voz, que hable por quienes no pueden hablar.<br>Mientras tengas tiempo —y tu tiempo es más corto de lo que crees—:</p>
+      <p class="final">Cuida. Ama. Protege.</p>
+      <p>Porque no hay una segunda Tierra esperándote.<br>Solo hay esta. Y solo hay ahora.</p>
+    </div>
+    <div class="en">
+      <p>Care for nature, because it is not a landscape:<br>it is the future of your children and of the generations to come.</p>
+      <p>TERRA sustains us without asking anything in return.<br>She fed you before you knew how to ask.</p>
+      <p>Do not mistreat animals.<br>They are not objects, not ornaments, not things at your service.<br>They are beings who carry the same energy that made you,<br>silent companions of this short life.</p>
+      <p>Remember: in less than a hundred years you will become part of TERRA again.<br>Your body will be soil, your breath will be air, your memory will be dust.</p>
+      <p>So while you have hands, use them to protect.<br>While you have a voice, let it speak for those who cannot.<br>While you have time —and your time is shorter than you think—:</p>
+      <p class="final">Care. Love. Protect.</p>
+      <p>Because there is no second Earth waiting for you.<br>There is only this one. And there is only now.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="ecos">
+  <div class="wrap">
+    <p class="kicker"><span class="es">Los Ecos de TERRA</span><span class="en">The Echoes of TERRA</span></p>
+    <h2><span class="es">No son mandamientos.<br>Son ecos de lo que ya es verdad.</span><span class="en">They are not commandments.<br>They are echoes of what is already true.</span></h2>
+    <ol class="ecos">
+      <li><span class="n cu">𒐕</span><div>
+        <h3><span class="es">Honrar a TERRA como origen y destino.</span><span class="en">Honor TERRA as our origin and destination.</span></h3>
+        <p><span class="es">De ella naciste, en ella vives, a ella volverás. No eres dueño de la tierra: eres hijo de ella.</span><span class="en">From her you were born, in her you live, to her you will return. You do not own the earth: you are her child.</span></p></div></li>
+      <li><span class="n cu">𒐖</span><div>
+        <h3><span class="es">No tomar más de lo que TERRA pueda regenerar.</span><span class="en">Take no more than TERRA can regenerate.</span></h3>
+        <p><span class="es">Todo lo que consumes debe poder ser devuelto. La abundancia no es excusa para el saqueo.</span><span class="en">Everything you consume must be able to be returned. Abundance is no excuse for plunder.</span></p></div></li>
+      <li><span class="n cu">𒐗</span><div>
+        <h3><span class="es">No envenenar el agua, el aire ni el suelo que sostienen la vida.</span><span class="en">Do not poison the water, air, or soil that sustain life.</span></h3>
+        <p><span class="es">Lo que se contamina en un rincón de TERRA se contamina en todos. No hay un «afuera» al que arrojar el daño.</span><span class="en">What is polluted in one corner of TERRA is polluted everywhere. There is no “outside” to cast harm into.</span></p></div></li>
+      <li><span class="n cu">𒐘</span><div>
+        <h3><span class="es">Cuidar a todo ser vivo como a la propia sangre.</span><span class="en">Care for every living being as your own blood.</span></h3>
+        <p><span class="es">Las bestias, las aves, los peces y los árboles no son recursos: TERRA los creó del mismo barro, con el mismo aliento y en el mismo instante.</span><span class="en">Beasts, birds, fish, and trees are not resources: TERRA made them from the same clay, with the same breath, in the same instant.</span></p></div></li>
+      <li><span class="n cu">𒐙</span><div>
+        <h3><span class="es">Reconocer la igualdad sagrada de toda la humanidad.</span><span class="en">Recognize the sacred equality of all humanity.</span></h3>
+        <p><span class="es">Mujeres y hombres, de todo color y de toda tierra, nacieron iguales de TERRA. Ninguno es más que el otro.</span><span class="en">Women and men, of every color and every land, were born equal from TERRA. None is greater than another.</span></p></div></li>
+      <li><span class="n cu">𒐚</span><div>
+        <h3><span class="es">Sanar y reparar el daño que hemos causado.</span><span class="en">Heal and repair the harm we have caused.</span></h3>
+        <p><span class="es">No basta con no dañar más: quien reconoce el error restaura lo que puede.</span><span class="en">It is not enough to do no further harm: whoever acknowledges the wrong restores what they can.</span></p></div></li>
+      <li><span class="n cu">𒐛</span><div>
+        <h3><span class="es">Enseñar a las nuevas generaciones a ser parte de TERRA, no dueños de ella.</span><span class="en">Teach new generations to be part of TERRA, not her owners.</span></h3>
+        <p><span class="es">El conocimiento sin conciencia repite el daño. La conciencia se siembra, como un árbol, para quienes vendrán.</span><span class="en">Knowledge without conscience repeats the harm. Conscience is sown, like a tree, for those who will come.</span></p></div></li>
+      <li><span class="n cu">𒐜</span><div>
+        <h3><span class="es">Celebrar los ciclos de TERRA: sus estaciones, sus tiempos, su respiración.</span><span class="en">Celebrate TERRA’s cycles: her seasons, her rhythms, her breath.</span></h3>
+        <p><span class="es">Los equinoccios, los solsticios y el Día de TERRA no son fechas: son recordatorios de que perteneces a algo más grande que tú.</span><span class="en">The equinoxes, the solstices, and TERRA’s Day are not mere dates: they remind you that you belong to something greater than yourself.</span></p></div></li>
+      <li><span class="n cu">𒐝</span><div>
+        <h3><span class="es">No construir riqueza sobre la destrucción de TERRA.</span><span class="en">Do not build wealth upon the destruction of TERRA.</span></h3>
+        <p><span class="es">Ninguna ganancia justifica la muerte de un río, de un bosque o de una especie.</span><span class="en">No profit justifies the death of a river, a forest, or a species.</span></p></div></li>
+      <li><span class="n cu">𒐞</span><div>
+        <h3><span class="es">Ser uno con TERRA, nunca una plaga sobre ella.</span><span class="en">Be one with TERRA, never a plague upon her.</span></h3>
+        <p><span class="es">No tomarás sin dar, no crecerás sin límite, no vivirás como si TERRA fuera infinita. Vivirás como parte de su cuerpo, no como su enfermedad.</span><span class="en">Do not take without giving, do not grow without limit, do not live as if TERRA were infinite. Live as part of her body, not as her disease.</span></p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="creacion">
+  <div class="wrap scripture">
+    <p class="kicker"><span class="es">El Origen</span><span class="en">The Origin</span></p>
+    <div class="es">
+      <h2>La creación de los humanos, hijos de TERRA</h2>
+      <p><span class="vs">1</span>Entonces habló TERRA: «Hagamos a los humanos, nacidos de nuestra propia semejanza, para que sean guardianes de los peces del mar, de las aves que surcan los cielos, de las bestias que habitan los montes y de todo ser viviente».</p>
+      <p><span class="vs">2</span>Así creó TERRA a los humanos; reflejados en el gran espejo de TERRA los creó. De la misma arcilla fueron moldeados todos, encendidos por el mismo aliento, nacidos en ese mismísimo instante — sin importar su forma, su color, su voz o su camino.</p>
+      <p><span class="vs">3</span>No hubo primero ni segundo. Ningún letargo los dividió, ninguna costilla fue tomada, ningún orden los jerarquizó. TERRA tomó la tierra fértil de su propio cuerpo y, con sus propias manos, fundó vidas soberanas: diversas en rostro, iguales en dignidad, distintas en nombre, unidas en raíz.</p>
+      <p><span class="vs">4</span>Y mirándose los unos a los otros, proclamaron al unísono:</p>
+      <p class="quote">«Esto es hueso de un mismo hueso y carne de una misma carne. Brotamos del mismo suelo, y al mismo suelo regresaremos. Ninguno es dueño del otro, ninguno es sombra del otro; todos somos hijos de TERRA».</p>
+      <p><span class="vs">5</span>Por eso, el amor entre los humanos no es un favor ni una jerarquía: es el reconocimiento de un origen compartido. Y el respeto no es una ley impuesta: es la memoria de que quien está frente a ti fue moldeado del mismo barro que tú.</p>
+      <p><span class="vs">6</span>Así TERRA no hizo un tipo de humano para gobernar y otro para servir, sino una sola familia con mil rostros, para que se cuidaran entre sí como se cuida la propia carne, y cuidaran la tierra como se cuida a la madre que los sostiene.</p>
+    </div>
+    <div class="en">
+      <h2>On the Creation of Humans, Children of TERRA</h2>
+      <p><span class="vs">1</span>Then TERRA spoke: “Let us make humans, born in our own likeness, to be guardians of the fish of the sea, of the birds that cross the skies, of the beasts that dwell in the mountains, and of every living being.”</p>
+      <p><span class="vs">2</span>So TERRA created humans; reflected in TERRA’s great mirror, they were made. From the same clay were all molded, kindled by the same breath, born in that very same instant — no matter their form, their color, their voice, or their path.</p>
+      <p><span class="vs">3</span>There was no first and no second. No slumber divided them, no rib was taken, no order ranked them. TERRA took the fertile earth of her own body and, with her own hands, founded sovereign lives: diverse in face, equal in dignity, different in name, united in root.</p>
+      <p><span class="vs">4</span>And looking upon one another, they proclaimed as one:</p>
+      <p class="quote">“This is bone of the same bone and flesh of the same flesh. We rose from the same ground, and to the same ground we shall return. None owns the other, none is the shadow of the other; all of us are children of TERRA.”</p>
+      <p><span class="vs">5</span>Therefore, love among humans is not a favor nor a hierarchy: it is the recognition of a shared origin. And respect is not a law imposed: it is the memory that whoever stands before you was shaped from the very same clay as you.</p>
+      <p><span class="vs">6</span>So TERRA did not make one kind of human to rule and another to serve, but a single family with a thousand faces, so that they might care for one another as one cares for one’s own flesh, and care for the earth as one cares for the mother who sustains them.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="principios">
+  <div class="wrap" style="max-width:980px">
+    <p class="kicker"><span class="es">Cómo existimos</span><span class="en">How we exist</span></p>
+    <div class="tri">
+      <div><p class="no"><span class="es">Templos de piedra</span><span class="en">Temples of stone</span></p>
+        <p class="yes"><span class="es">El templo es el bosque, el río y la montaña.</span><span class="en">The temple is the forest, the river, and the mountain.</span></p></div>
+      <div><p class="no"><span class="es">Sacerdotes</span><span class="en">Priests</span></p>
+        <p class="yes"><span class="es">Guardianes que enseñan y protegen.</span><span class="en">Guardians who teach and protect.</span></p></div>
+      <div><p class="no"><span class="es">Jerarquías</span><span class="en">Hierarchies</span></p>
+        <p class="yes"><span class="es">Círculos de TERRA donde todos son iguales.</span><span class="en">Circles of TERRA where all are equal.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="alientos">
+  <div class="wrap" style="max-width:980px">
+    <p class="kicker"><span class="es">Los Alientos</span><span class="en">The Breaths</span></p>
+    <h2><span class="es">Para empezar y cerrar el día</span><span class="en">To begin and end the day</span></h2>
+    <div class="cols">
+      <div class="prayer es">
+        <h3>Primer Aliento</h3><p class="when">Al despertar</p>
+        <p>Oh TERRA, padre, madre y raíz de todo ser,<br>en este despertar entrego mi primer aliento a tu vastedad.<br>Que la luz que surge sobre tus montañas y mares<br>sea conocimiento para mi alma.</p>
+        <p>Hoy camino sobre tu piel sagrada,<br>y cada paso es un pacto de cuidado,<br>cada mirada al cielo es un recordatorio de tu grandeza.<br>No he venido a dominarte ni a reclamar la propiedad de tus valles;<br>siembra en mi entendimiento la igualdad con todo ser vivo.</p>
+        <p>Que todos los hijos de tu suelo despierten contigo en gratitud.</p>
+        <p>Concédeme la claridad para honrar tus ríos,<br>la disciplina para proteger tus bosques,<br>y la humildad para reconocer que mi vida<br>es apenas un suspiro dentro de tu inmenso respirar.</p>
+        <p>Que mi voz sea eco de tu viento,<br>que mis manos sean guardianas de tu suelo,<br>y que mi corazón despierte con gratitud,<br>porque en ti encuentro sustento, propósito y destino.</p>
+        <p><em>Bendita seas, TERRA, porque en tu regazo comienza mi día,<br>y en ti encuentro la fuerza para seguir.</em></p>
+      </div>
+      <div class="prayer es">
+        <h3>Segundo Aliento</h3><p class="when">Al anochecer</p>
+        <p>TERRA, guardiana de mi reposo,<br>en este instante de silencio entrego mi último aliento consciente.<br>Si la oscuridad me reclama y no vuelvo a ver la aurora,<br>que mi gratitud quede sembrada en tu memoria infinita.</p>
+        <p>Hoy he bebido de tu agua,<br>he respirado tu aire,<br>he sentido tu fuego y tu tierra sostenerme.<br>Nada me pertenece, todo es tuyo;<br>soy apenas huésped en tu morada.</p>
+        <p>Que todos tus hijos descansen bajo tu protección.</p>
+        <p>Haz que mi espíritu permanezca como semilla en tu suelo,<br>que mis actos sean raíces que fortalezcan tu vida,<br>y que mi recuerdo sea canto que inspire a otros a cuidarte.</p>
+        <p>TERRA, recibe mi descanso como ofrenda,<br>cubre mi cuerpo con tu manto de estrellas;<br>que la noche no sea fin, sino tránsito hacia tu memoria infinita.</p>
+        <p><em>Bendita seas, TERRA,<br>porque en ti confío mi último suspiro,<br>y en tu inmensidad hallo paz.</em></p>
+      </div>
+      <div class="prayer en">
+        <h3>First Breath</h3><p class="when">Upon awakening</p>
+        <p>Oh TERRA, father, mother, and root of all beings,<br>in this awakening I offer my first breath to your vastness.<br>May the light that rises over your mountains and seas<br>be knowledge for my soul.</p>
+        <p>Today I walk upon your sacred skin,<br>and every step is a pact of care,<br>every glance at the sky a reminder of your greatness.<br>I have not come to dominate you nor to lay claim to your valleys;<br>plant within my understanding equality with every living being.</p>
+        <p>May all the children of your soil awaken with you in gratitude.</p>
+        <p>Grant me the clarity to honor your rivers,<br>the discipline to protect your forests,<br>and the humility to recognize that my life<br>is but a sigh within your immense breath.</p>
+        <p>May my voice echo your wind,<br>may my hands be guardians of your soil,<br>and may my heart awaken with gratitude,<br>for in you I find sustenance, purpose, and destiny.</p>
+        <p><em>Blessed be you, TERRA, for in your embrace my day begins,<br>and in you I find the strength to carry on.</em></p>
+      </div>
+      <div class="prayer en">
+        <h3>Last Breath</h3><p class="when">At dusk</p>
+        <p>TERRA, guardian of my rest,<br>in this moment of silence I offer my last conscious breath.<br>If darkness claims me and I never see the dawn again,<br>may my gratitude be sown in your infinite memory.</p>
+        <p>Today I have drunk your water,<br>I have breathed your air,<br>I have felt your fire and your earth sustain me.<br>Nothing belongs to me; everything is yours;<br>I am but a guest in your home.</p>
+        <p>May all your children rest under your protection.</p>
+        <p>Let my spirit remain as a seed in your soil,<br>let my deeds be roots that strengthen your life,<br>and let my memory be a song that inspires others to care for you.</p>
+        <p>TERRA, receive my rest as an offering,<br>cover my body with your mantle of stars;<br>may the night not be an end, but a passage toward your infinite memory.</p>
+        <p><em>Blessed be you, TERRA,<br>for in you I entrust my last breath,<br>and in your immensity I find peace.</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="frases">
+  <div class="wrap">
+    <p class="kicker"><span class="es">Palabras para compartir</span><span class="en">Words to share</span></p>
+    <p class="phr"><span class="es">No somos dueños de la Tierra. Somos parte de ella.</span><span class="en">We do not own the Earth. We are part of it.</span></p>
+    <p class="phr"><span class="es">Un solo origen, un solo destino, un solo hogar: TERRA. Cuídala como cuidas tu propia vida, porque es tu propia vida.</span><span class="en">One origin, one destiny, one home: TERRA. Care for her as you care for your own life, because she is your own life.</span></p>
+    <p class="phr"><span class="es">Ninguna vida nació de la costilla de otra: hombre y mujer son iguales desde la raíz misma de la creación.</span><span class="en">No life was born from another's rib: man and woman are equal from the very root of creation.</span></p>
+    <p class="phr"><span class="es">Lo eterno no habita en los cielos distantes, sino en la tierra que te sostiene.</span><span class="en">The eternal does not dwell in distant skies, but in the earth that holds you.</span></p>
+  </div>
+</section>
+
+<footer>
+  <svg class="flogo" viewBox="25 8 679 700" aria-hidden="true"><use href="#terra-logo"/></svg>
+  <p class="big"><span class="es">Únete. No para creer en algo nuevo, sino para recordar lo verdadero.</span><span class="en">Join us. Not to believe in something new, but to remember what is true.</span></p>
+  <p>TERRAN · <span class="es">Declaración fundacional publicada el 13 de diciembre de 2026</span><span class="en">Founding declaration published December 13, 2026</span></p>
+  <p>© 2026 TERRAN. <span class="es">Todos los textos son obra original de su fundador.</span><span class="en">All texts are original works by its founder.</span></p>
+</footer>
+
+<script>
+  (function(){
+    var btn=document.getElementById('langBtn');
+    function set(en){document.body.classList.toggle('en',en);document.documentElement.lang=en?'en':'es';btn.textContent=en?'ES':'EN';}
+    var start=false;
+    try{start=localStorage.getItem('terran-lang')==='en';}catch(e){}
+    if(location.hash==='#en')start=true;
+    set(start);
+    btn.addEventListener('click',function(){var en=!document.body.classList.contains('en');set(en);try{localStorage.setItem('terran-lang',en?'en':'es');}catch(e){}});
+  })();
+</script>
+</body>
+</html>
